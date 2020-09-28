@@ -1,5 +1,5 @@
 ## CS2REACTJS is a free and open source Rapid Application Development tool.
-CS2REACTJS is a tool for modeling and generating Web applications that are created with ReactJs Material UI, ReactJs Fluent UI or any other ReactJs UI library.
+It's a tool for modeling and generating Web applications that are created with ReactJs Material UI, ReactJs Fluent UI or any other ReactJs UI library.
 ### It's implemented as Microsoft Visual Studio Extension (.vsix) and consists of five wizards:
 1.  DBContext Wizard
 1.  ModelViews Wizard
