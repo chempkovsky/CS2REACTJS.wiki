@@ -15,8 +15,10 @@ It's a tool for modeling and generating Web applications that are created with R
 * Using **FeatureScripts Wizard** arranges generated components on the pages
 * The developer adds next entity to the project and repeats all the steps above.
 
-    - The DBContext, Model Views and WebApiServices wizards are used to create the back end part of the application. The generated code for this part of the app is C# classes.
-    - The JavaScripts and FeatureScripts wizards are used to create the front end part of the application. The generated code for this part of the app is Typescript classes and interfaces.
+**Remark:**
+
+  - The **DBContext**, **ModelViews** and **WebApiServices** wizards are used to generate the back end part of the application. These three wizards are C # class generators.
+  - The **JavaScripts** and **FeatureScripts** wizards are used to create the front end part of the application. These two wizards generate Typescript classes, Typescript interfaces and css-files.
 
 ### Talking about "generator scripts":
 * Generators are built on the basis of "T4 Text Template"-Microsoft technology.
