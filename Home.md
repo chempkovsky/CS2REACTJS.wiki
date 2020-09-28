@@ -15,12 +15,36 @@ It's a tool for modeling and generating Web applications that are created with R
 * Using **FeatureScripts Wizard** arranges generated components on the pages
 * The developer adds next entity to the project and repeats all the steps above.
 
-**Remark:**
-
-  - The **DBContext**, **ModelViews** and **WebApiServices** wizards are used to generate the back end part of the application. These three wizards are C # class generators.
-  - The **JavaScripts** and **FeatureScripts** wizards are used to create the front end part of the application. These two wizards generate Typescript classes, Typescript interfaces and css-files.
-
 ### Talking about "generator scripts":
 * Generators are built on the basis of "T4 Text Template"-Microsoft technology.
 * As a result, the developer can modify or rewrite any T4 script at any time.
 * The latter makes **CS2Reactjs** an extremely flexible application development tool that speeds up the development process by several times.
+
+### Remarks:
+#### The **DBContext**, **ModelViews** and **WebApiServices** wizards are used to generate the back end part of the application. These three wizards are C # class generators.
+#### The **JavaScripts** and **FeatureScripts** wizards are used to create the front end part of the application. These two wizards generate Typescript classes, Typescript interfaces and css-files.
+#### With CS2Reactjs, a developer can model and generate editing forms with master-detail relationships at the user-controls level with a following rules :
+- any user-control of the detailed-entity is disabled until the user control of the master-entity is defined :
+    - For instance, user-control  for Manuscript will be disabled until the user-control for Author is defined
+- any user-control of the detailed-entity displays data with applied filter defined by the user-control of the master-entity.
+     - For instance, user-control  for Manuscript displays manuscripts of the selected Author
+
+#### With CS2Reactjs, a developer can model and generate the pairs of tabular data forms with master-detail relationships where:
+- Selecting row in the master table fires event to apply filter in the detail-table
+- Function to Add(Update/Delete) to the details table is also avalable. User controls associated with the master-entity are disabled and filled with the correct data even for the “Add item” form.
+
+#### With CS2Reactjs, a developer can model and generate reactjs routing navigation chains of any length:
+- Navigation is carried out from the row of the master table. It fires event to apply filter in the detail-table.
+- Function to Add(Update/Delete) to any table in the navigation chain is available. And again, the user controls associated with the master-entity are disabled and filled with the correct data even for the “Add item” form
+
+#### With CS2Reactjs, a developer can model and generate User Interface based on the dialog-boxes and(or) User Interface based on Routing:
+- Using User Interface based on the dialog-boxes Add(Update/Delete) form is displayed as a Dialog.
+- Using User Interface based on the Routing Add(Update/Delete) form is displayed as a separate page to route
+#### With FeatureSripts Wizard, a developer can model and generate pages with one or more child tabular forms.
+- On such pages, only one child form can support routing
+#### With CS2Reactjs, a developer can generate dashboard with ready to use user authentication
+
+#### All components generated with CS2Reactjs supports bitmask-based authorization.
+- A developer can generate bitmask-based authorization that uses Microsoft Asp .NET storage
+- or
+- a set of components that can be used independently (this approach requires additional coding)
