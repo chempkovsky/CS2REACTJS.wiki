@@ -17,4 +17,4 @@ It's a tool for modeling and generating Web applications that are created with R
 ### Talking about "generator scripts":
 * Generators are built on the basis of "T4 Text Template"-Microsoft technology.
 * As a result, the developer can modify or rewrite any T4 script at any time.
-* The latter makes CS2Reactjs an extremely flexible application development tool that speeds up the development process by several times.
+* The latter makes **CS2Reactjs** an extremely flexible application development tool that speeds up the development process by several times.
