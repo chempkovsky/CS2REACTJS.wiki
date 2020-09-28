@@ -1,1 +1,1 @@
-# Welcome to the CS2REACTJS wiki!
+# CS2REACTJS is Free Open Source tool
