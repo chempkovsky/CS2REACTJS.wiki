@@ -1,9 +1,17 @@
 ## CS2REACTJS is a free and open source Rapid Application Development tool.
 - It's a tool for modeling and generating Web SPA applications that are created with ReactJs Material UI or ReactJs Fluent UI or any other ReactJs UI library.
-- The created Web SPA application is an enterprise level application.
-  - Lazy loading solves the technical aspect of building enterprise applications
-  - The generated code solves described below business aspects of building enterprise applications:
-    - developer can model and generate editing forms with master-detail relationships at the user-controls level with a following rules :
+- With CS2REACTJS, a developer can create an **Enterprise** SPA web application.
+
+What does an **enterprise-level application** mean?
+***
+  - First (**business aspect**), an enterprise application is a **huge number of data structures**. Each data structure requires the implementation of its own user interface and business logic in the code behind, i.e. each data structure requires its own set of components. 
+    - You will never create enterprise applications without being able to quickly create a typical set of components for each data structure of your app. 
+  - Second (**technical aspect**), **a huge number of components** require a fast loading mechanism on the client side
+    - You will never create enterprise applications without fast loading mechanism
+***  
+  - Lazy loading of ReactJs **solves** the **technical aspect** of building enterprise applications
+  - With CS2REACTJS, the generated code **solves** the **business aspects** of building enterprise applications described below:
+    - For any data structure the developer can model and generate editing forms with master-detail relationships at the user-controls level with a following rules:
       - any user-control of the detailed-entity is disabled until the user control of the master-entity is defined :
          - For instance, user-control for Manuscript will be disabled until the user-control for Author is defined
       - any user-control of the detailed-entity displays data with applied filter defined by the user-control of the master-entity.
@@ -14,7 +22,6 @@
      - developer can model and generate reactjs routing navigation chains of any length:
        - Navigation is carried out from the row of the master table. It fires event to apply filter in the detail-table.
        - Function to Add(Update/Delete) to any table in the navigation chain is available. And again, the user controls associated with the master-entity are disabled and filled with the correct data even for the “Add item” form
-  - You never build enterprise applications without automating common tasks. First, an enterprise application is a **huge number of data structures**. Each data structure requires the implementation of its own user interface and business logic in the code behind, i.e. each data structure requires its own set of components. CS2REACTJS gives such a list of components.
 
 ### It's implemented as Microsoft Visual Studio Extension (.vsix) and consists of five wizards:
 1.  DBContext Wizard
