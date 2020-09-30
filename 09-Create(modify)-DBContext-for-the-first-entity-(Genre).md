@@ -8,7 +8,7 @@ The DBContext Wizard is a tool that creates or modifies an existing DBContext fi
 - Step #1:
     - Right Click “Literature” of the “Dm02Context”-project and Select “DBContext Wizard” menu item to open the Wizard dialog
 
-    ![picture](img/img0505.png)
+![picture](https://github.com/chempkovsky/CS2REACTJS/blob/master/img/img0505.png)
 
     - Note:
         - On the first page of the dialog the destination folder is shown. The destination folder is the folder in which the generated file will be created.
@@ -18,34 +18,34 @@ The DBContext Wizard is a tool that creates or modifies an existing DBContext fi
         - On the second page of the dialog the developer should select existing DbContext file or create new one.
         - Since no DbContext is created, enter “LitDbContext” and click the “Create New DbContext” button
 
-    ![picture](img/img0507.png)
+![picture](https://github.com/chempkovsky/CS2REACTJS/blob/master/img/img0507.png)
 
 - Step #3:
     - On the third page of the dialog the developer should select the script to generate the code. There are two items in the list
         - DbContext.Net.cs.t4
         - DbContext.Net.Core.cs.t4
 
-    ![picture](img/img050801.png)
+![picture](https://github.com/chempkovsky/CS2REACTJS/blob/master/img/img050801.png)
 
 
     - Select “DbContext.Net.cs.t4”
     - Click Next twice
     - Click “Save” button
 
-    ![picture](img/img050802.png)
+![picture](https://github.com/chempkovsky/CS2REACTJS/blob/master/img/img050802.png)
 
     - Click “Next” to get the second page
 - Step #4:
     - The developer is again on the second page. Now select the "Dm02Context" project and the "LitDbContext" context that has already been created. 
 
-    ![picture](img/img0509.png)
+![picture](https://github.com/chempkovsky/CS2REACTJS/blob/master/img/img0509.png)
 
     - Click “Next” 
 
 - Step #5:
     - On the third page select “Dm01Entity”-project and “LitGenre”-entity. 
 
-    ![picture](img/img0510.png)
+![picture](https://github.com/chempkovsky/CS2REACTJS/blob/master/img/img0510.png)
 
     - Click “Add required property to DbContext”
         - `DbSet<LitGenre>`
@@ -55,7 +55,7 @@ The DBContext Wizard is a tool that creates or modifies an existing DBContext fi
     - On the same third page, the “Modify”-button became available. 
     - The developer must explicitly define the primary key. 
 
-    ![picture](img/img0511.png)
+![picture](https://github.com/chempkovsky/CS2REACTJS/blob/master/img/img0511.png)
 
     - Click “Modify”
 
@@ -64,7 +64,7 @@ The DBContext Wizard is a tool that creates or modifies an existing DBContext fi
     - Select “HasKey.Net.cs.t4” template
     - Click “Create(Modify)” button. It will add Fluent Api definition of the primary key for “LitGenre”.
 
-    ![picture](img/img0512.png)
+![picture](https://github.com/chempkovsky/CS2REACTJS/blob/master/img/img0512.png)
 
     ```csharp
     modelBuilder.Entity<LitGenre>().HasKey(p => p.GenreId);
