@@ -2,7 +2,7 @@
 According to the Database structure 
 (https://github.com/chempkovsky/CS2REACTJS/wiki/05-database-structure-for-which-we-are-creating-the-application)
 
-And according to the rules defined in article "06 Development Process Cycle"
+And according to the rules defined in the article "06 Development Process Cycle"
 (https://github.com/chempkovsky/CS2REACTJS/wiki/06-The-development-process-cycle)
 
 we can start with any entity from the list: **Edition, Genre, Country and Language**
