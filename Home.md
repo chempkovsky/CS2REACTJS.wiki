@@ -2,7 +2,13 @@
 - It's a tool for modeling and generating Web SPA applications that are created with ReactJs Material UI or ReactJs Fluent UI or any other ReactJs UI library.
 - With CS2REACTJS, a developer can create an **Enterprise** SPA web application.
 
-What does an **enterprise-level application** mean?
+What does an **enterprise application** mean?
+ - Enterprise web applications 
+   - should load quickly on the client side
+   - should be built from off-the-shelf components.
+   - must have a rich client interface
+   - must include a security module
+
 ***
   - First (**business aspect**), an enterprise application is a **huge number of data structures**. Each data structure requires the implementation of its own user interface and business logic in the code behind, i.e. each data structure requires its own set of components. 
     - You will never create enterprise applications without being able to quickly create a typical set of components for each data structure of your app. 
