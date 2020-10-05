@@ -80,3 +80,13 @@ The DBContext Wizard is a tool that creates or modifies an existing DBContext fi
         .HasDatabaseGeneratedOption(DatabaseGeneratedOption.None);
     ```
     - This gives a hint that GenreId is not an Identity
+
+- Step #9 (Optional):
+    - Open “LitDbContext.cs” file
+    - Find the constructor and change as follows:
+    ```csharp
+        public LitDbContext()
+          : base("name=LitConnection")
+        {
+        }
+    ```
