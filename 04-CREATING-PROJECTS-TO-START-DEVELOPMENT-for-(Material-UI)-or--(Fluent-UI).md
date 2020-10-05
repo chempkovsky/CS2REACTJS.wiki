@@ -74,6 +74,9 @@ This presentation explains how to create projects **for the client and server si
     - enter two commands
       - npm install react-router-dom
       - npm install @types/react-router-dom --save
+- Step #11 
+    - enter two commands
+      - npm i @date-io/date-fns@1.x date-fns
 
 ## Creating C# projects for the Server side.
 - CS2Reactjs is solution level tool. So, let's create four projects, one for each type of object (**Only for cross-project demonstration**):
@@ -184,7 +187,7 @@ This presentation explains how to create projects **for the client and server si
         - Do NOT select LitAppFluent-folder:
             - C:\Development\Demo\LitAppFluent
 
-- Step #8:
+- Step #9:
     - It is highly recommended to install in your network or virtual environment the following software:
         - MSSQL 2019 Developer Edition (Free Server)
         - SQL Server Management Studio 18.5 (Free Studio)
