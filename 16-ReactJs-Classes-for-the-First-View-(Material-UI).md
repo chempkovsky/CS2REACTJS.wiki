@@ -93,12 +93,12 @@
         - All settings were saved during the first batch.
 
 - In “Batch actions” dialog
-        - Select “01420-SForm.json”
-    - Click “Start”-button
-        - Select “01500-EForm.json”
-    - Click “Start”-button
-        - Select “01600-LForm.json”
-    - Click “Start”-button
+    - Select **“01420-SForm.json”**
+      - Click “Start”-button
+    - Select **“01500-EForm.json”**
+      - Click “Start”-button
+    - Select **“01600-LForm.json”**
+      - Click “Start”-button
     - Close both dialogs
 ```html
     <LitGenreViewLformComponent/>
