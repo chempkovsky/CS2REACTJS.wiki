@@ -8,7 +8,7 @@ This presentation explains how to create projects **for the client and server si
 
      `C:\Development\Demo`
 
-### Client side: Create a reactjs project named "LitAppMatetial" to use the Material UI library.
+### Client side: Create a reactjs project named "litappmatetial" to use the Material UI library.
 - Step #1
   - Run Windows command prompt cmd.exe
 - Step #2
@@ -16,10 +16,10 @@ This presentation explains how to create projects **for the client and server si
     - cd c:\Development\Demo
 - Step #3
   - To create the project enter the command:
-    - npx create-react-app LitAppMatetial --template typescript
+    - npx create-react-app litappmatetial --template typescript
 - Step #4
   - enter command
-    - cd LitAppMatetial
+    - cd litappmatetial
 - Step #5 According to https://material-ui.com/getting-started/installation/
     - enter command
       - npm install @material-ui/core
@@ -49,7 +49,7 @@ This presentation explains how to create projects **for the client and server si
       - npm i @material-ui/pickers
 
 
-### Client side: Create a reactjs project named "LitAppFluent" to use the Microsoft Fluent UI library.
+### Client side: Create a reactjs project named "litappfluent" to use the Microsoft Fluent UI library.
 - Step #1
   - Run Windows command prompt cmd.exe
 - Step #2
@@ -57,10 +57,10 @@ This presentation explains how to create projects **for the client and server si
     - cd c:\Development\Demo
 - Step #3
   - To create the project enter the command:
-    - npx create-react-app LitAppFluent --template typescript
+    - npx create-react-app litappfluent --template typescript
 - Step #4
   - enter command
-    - cd LitAppFluent
+    - cd litappfluent
 - Step #5 According to https://developer.microsoft.com/en-us/fluentui#/get-started
   - enter command
     - npm install @fluentui/react
