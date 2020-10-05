@@ -64,9 +64,6 @@ This presentation explains how to create projects **for the client and server si
 - Step #5 According to https://developer.microsoft.com/en-us/fluentui#/get-started
   - enter command
     - npm install @fluentui/react
-- Step #5 According to https://developer.microsoft.com/en-us/fluentui#/get-started
-  - enter command
-    - npm install @fluentui/react
 - Step #6 According to https://www.npmjs.com/package/react-number-format
   - enter command
     - npm install react-number-format --save
@@ -163,8 +160,13 @@ This presentation explains how to create projects **for the client and server si
         - App_Start\WebApiConfig.cs
         - Add “using”:
             - using System.Web.Http.Cors;
-    - In the body of the “Register” method add:
-        - `config.EnableCors(new EnableCorsAttribute("*", headers:"*", methods:"*"));`
+        - In the body of the “Register” method add:
+            - `config.EnableCors(new EnableCorsAttribute("*", headers:"*", methods:"*"));`
+    - In Dm04WebApp project open file:
+        - Providers\ApplicationOAuthProvider.cs
+        - In the body of the “GrantResourceOwnerCredentials” method add:
+          - `context.OwinContext.Response.Headers.Add("Access-Control-Allow-Origin", new[] { "*" });`
+
 - Step #7:
     - Open the “ReactDmLit” solution
     - In the solution explorer right click solution node add select “Add/Existing Web site” menu item
