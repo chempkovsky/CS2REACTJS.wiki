@@ -67,3 +67,6 @@ const  LitGenreViewLformComponent = lazy(() => import('./components/lit-genre-vi
   - open Terminal ("Terminal/New Terminal"-menu item)
   - in the terminal run the command
   - npm start
+- The result is as below
+
+![picture](https://github.com/chempkovsky/CS2REACTJS/blob/master/img/imgwiki018s01.png)
