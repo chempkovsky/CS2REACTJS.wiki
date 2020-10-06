@@ -1,6 +1,6 @@
 - Before generating Web Api service the developer must define the set of View’s properties that 
   - will be used for filtering 
-    - and the set of View’s properties that 
+- and the set of View’s properties that 
   - will be used for sorting.
 - To Generate Web Api service
     - Run Visual Studio and Open “DmLit” solution
