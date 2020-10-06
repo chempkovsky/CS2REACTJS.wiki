@@ -45,9 +45,9 @@ The DBContext Wizard is a tool that creates or modifies an existing DBContext fi
 
 ![picture](https://github.com/chempkovsky/CS2REACTJS/blob/master/img/imgwiki022s03.png)
 
-    ```csharp
+```csharp
     modelBuilder.Entity<LitEdition>().HasKey(p => p.EditionId);
-    ```
+```
 
 - Step #6 (Optional):
     - Open “LitDbContext.cs” file
