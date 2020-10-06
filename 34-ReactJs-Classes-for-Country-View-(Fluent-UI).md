@@ -49,7 +49,7 @@
 
 - On the third page of the dialog the developer should select the View. Select:
     - “LitCountryView“. 
-- In the left panel select “UI List Properties” node and check Shown for both:
+- In the left panel select “UI List Properties” node and check "Shown" for all:
     - Iso3
     - Iso2
     - CountryName
