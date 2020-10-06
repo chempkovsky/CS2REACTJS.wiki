@@ -47,7 +47,7 @@
       </div>
     );
 ```
-- Add definition of `LitGenreViewLformComponent` 
+- Add definition of `LitEditionViewLformComponent` 
 ```html
 const  LitEditionViewLformComponent = lazy(() => import('./components/lit-edition-view/components/lform/lit-edition-view-lform.component'));
 ```
