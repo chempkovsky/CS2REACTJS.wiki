@@ -113,3 +113,27 @@
 - Note #2:
     - Sform and Eform are the basic forms with all the user interface logic for the given View.
     - Other forms are wrappers for these two.
+- Note #3: Identity issue
+  - Since EditionId is an Identity field we set InputType New=ReadOnly 
+  - On the other hand EditionId is a required field. It means EditionId should be deffined before sending to the Backend.
+  - To make sure that EditionId is defined with a default value open the file
+
+` src\services\lit-edition-view\lit-edition-view.service.tsx `
+
+     find `addone` method
+
+`public static addone(appGlblSettings: IAppGlblHttpHlpInterface, item: ILitEditionView): Promise<Response> {...}`
+
+     and make sure that Identity filed is correctly defined with a default value
+```javascript
+        if(!(typeof item === 'undefined')) {
+            if(!(item === null)) {
+                if(typeof item.editionId === 'undefined') {
+                    item['editionId'] = 0;
+                }
+                if(item.editionId === null) {
+                    item['editionId'] = 0;
+                }
+            }
+        }
+```
