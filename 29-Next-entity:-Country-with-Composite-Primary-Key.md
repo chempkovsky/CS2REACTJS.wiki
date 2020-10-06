@@ -13,7 +13,7 @@ Let's continue with Edition
     - Right Click “Literature” of the **“Dm01Entity”**-project
     - Select **“Add/Class”** menu item
     - In the dialog enter the name for the class
-    - LitEdition
+    - LitCountry
     - Click **“Add”**
 - Step #2:
   - Open LitCountry file and modify the body of the class as it is shown on the slide
