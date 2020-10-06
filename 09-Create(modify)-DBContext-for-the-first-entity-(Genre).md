@@ -66,19 +66,19 @@ The DBContext Wizard is a tool that creates or modifies an existing DBContext fi
 
 ![picture](https://github.com/chempkovsky/CS2REACTJS/blob/master/img/img0512.png)
 
-    ```csharp
+```csharp
     modelBuilder.Entity<LitGenre>().HasKey(p => p.GenreId);
-    ```
+```
 - Step #8:
     - Open “LitDbContext.cs” file
     - Find the following method
     - `OnModelCreating(DbModelBuilder modelBuilder)`
     - And Insert the following line of code
-    ```csharp
+```csharp
         modelBuilder.Entity<LitGenre>()
         .Property(p => p.GenreId)
         .HasDatabaseGeneratedOption(DatabaseGeneratedOption.None);
-    ```
+```
     - This gives a hint that GenreId is not an Identity
 
 - Step #9 (Optional):
