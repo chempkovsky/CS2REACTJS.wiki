@@ -26,7 +26,7 @@
               <Divider />
               <ListItem button onClick={ ()=> this.onMenuItemClick('/dialect/lform') }>
                 <ListItemIcon> <Icon fontSize="small">fiber_manual_record_sharp</Icon> </ListItemIcon> 
-                <ListItemText primary="edition (lform)" />
+                <ListItemText primary="dialect (lform)" />
               </ListItem>
 ```
   - into definition of the `drawer`:
