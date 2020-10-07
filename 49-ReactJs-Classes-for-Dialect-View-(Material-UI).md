@@ -104,7 +104,7 @@
       - Click “Start”-button
     - Close both dialogs
 ```html
-    <LitLanguageViewLformComponent/>
+    <LitDialectViewLformComponent/>
 ```
 - In ”app-glbl-settings.service.tsx” set the correct URL of getWebApiPrefix method
 - With the VS 2019 run WebApi app (that is a server side) and with VS Code run LipApp (that is client side)
