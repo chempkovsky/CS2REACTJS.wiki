@@ -23,21 +23,21 @@
 
 - On the third page of the dialog the developer should select the View. 
     - Select:
-        - LitCountryView 
+        - LitLanguageView 
 
-![picture](https://github.com/chempkovsky/CS2REACTJS/blob/master/img/imgwiki032s01.png)
+![picture](https://github.com/chempkovsky/CS2REACTJS/blob/master/img/imgwiki040s01.png)
 
 - On the third page of the dialog the developer should define Properties for filtering and sorting. For our view, “Is used by filter” and “Is used by sorting” must be checked for:
     - Iso3 
     - Iso2
-    - CountryName
+    - LanguageName
 
-![picture](https://github.com/chempkovsky/CS2REACTJS/blob/master/img/imgwiki032s02.png)
+![picture](https://github.com/chempkovsky/CS2REACTJS/blob/master/img/imgwiki040s02.png)
 
 
 - On the third page of the dialog the developer should define the Web Api methods to generate. For our view all methods is checked
 
-![picture](https://github.com/chempkovsky/CS2REACTJS/blob/master/img/imgwiki032s03.png)
+![picture](https://github.com/chempkovsky/CS2REACTJS/blob/master/img/imgwiki040s03.png)
 
     - Click “Next”
 
