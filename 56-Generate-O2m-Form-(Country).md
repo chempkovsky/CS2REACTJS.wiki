@@ -22,8 +22,6 @@ O2m-form (one-to-many form) is a master-detail.
 
 ![picture](https://github.com/chempkovsky/CS2REACTJS/blob/master/img/img1005.png)
 
-`<LitCountryViewO2mComponent/>`-component will be generated
-
     - Click “Next”-button
 
 - On the third page of the dialog the developer should select the View. Select:
@@ -42,4 +40,5 @@ O2m-form (one-to-many form) is a master-detail.
 
 ![picture](https://github.com/chempkovsky/CS2REACTJS/blob/master/img/imgwiki056s04.png)
 
+`<LitCountryViewO2mComponent/>`-component will be generated
 
