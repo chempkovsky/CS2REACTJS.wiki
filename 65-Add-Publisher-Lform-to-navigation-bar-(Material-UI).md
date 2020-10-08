@@ -69,11 +69,11 @@ const  LitPublisherViewLformComponent = lazy(() => import('./components/lit-publ
   - npm start
 - The result is as below
 
-![picture](https://github.com/chempkovsky/CS2REACTJS/blob/master/img/imgwiki064s01.png)
+![picture](https://github.com/chempkovsky/CS2REACTJS/blob/master/img/imgwiki065s01.png)
 
 - click "Search"-button.
 - "Search"-dialog will be shown
 
-![picture](https://github.com/chempkovsky/CS2REACTJS/blob/master/img/imgwiki064s02.png)
+![picture](https://github.com/chempkovsky/CS2REACTJS/blob/master/img/imgwiki065s02.png)
 
 
