@@ -6,7 +6,7 @@ And according to the rules defined in the article "06 Development Process Cycle"
 
 we can continue with any entity from the list: **Dialect, Publisher and Author**
 
-Let's continue with Dialect
+Let's continue with Publisher
 
 - Step #1:
   - Run Visual Studio and Open “DmLit” solution
