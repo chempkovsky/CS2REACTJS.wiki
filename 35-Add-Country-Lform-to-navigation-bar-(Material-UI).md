@@ -26,7 +26,7 @@
               <Divider />
               <ListItem button onClick={ ()=> this.onMenuItemClick('/country/lform') }>
                 <ListItemIcon> <Icon fontSize="small">fiber_manual_record_sharp</Icon> </ListItemIcon> 
-                <ListItemText primary="edition (lform)" />
+                <ListItemText primary="country (lform)" />
               </ListItem>
 ```
   - into definition of the `drawer`:
@@ -40,14 +40,14 @@
               <Divider />
               <ListItem button onClick={ ()=> this.onMenuItemClick('/country/lform') }>
                 <ListItemIcon> <Icon fontSize="small">fiber_manual_record_sharp</Icon> </ListItemIcon> 
-                <ListItemText primary="edition (lform)" />
+                <ListItemText primary="country (lform)" />
               </ListItem>
         </List>
         <Divider />
       </div>
     );
 ```
-- Add definition of `LitEditionViewLformComponent` 
+- Add definition of `LitCountryViewLformComponent` 
 ```html
 const  LitCountryViewLformComponent = lazy(() => import('./components/lit-country-view/components/lform/lit-country-view-lform.component'));
 ```
