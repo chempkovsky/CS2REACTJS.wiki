@@ -94,4 +94,4 @@ const  LitDialectViewLformComponent = lazy(() => import('./components/lit-dialec
   - npm start
 - The result is as below
 
-![picture](https://github.com/chempkovsky/CS2REACTJS/blob/master/img/imgwiki044s01.png)
+![picture](https://github.com/chempkovsky/CS2REACTJS/blob/master/img/imgwiki052s01.png)
