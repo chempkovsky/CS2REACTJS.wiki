@@ -69,11 +69,11 @@ const  LitAuthorViewLformComponent = lazy(() => import('./components/lit-author-
   - npm start
 - The result is as below
 
-![picture](https://github.com/chempkovsky/CS2REACTJS/blob/master/img/imgwiki074s01.png)
+![picture](https://github.com/chempkovsky/CS2REACTJS/blob/master/img/imgwiki075s01.png)
 
 - click "Search"-button.
 - "Search"-dialog will be shown
 
-![picture](https://github.com/chempkovsky/CS2REACTJS/blob/master/img/imgwiki074s02.png)
+![picture](https://github.com/chempkovsky/CS2REACTJS/blob/master/img/imgwiki075s02.png)
 
 
