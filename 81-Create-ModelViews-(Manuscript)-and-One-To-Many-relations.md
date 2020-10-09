@@ -127,6 +127,11 @@ It is recommended to deselect the Principal property !!!
 ![picture](https://github.com/chempkovsky/CS2REACTJS/blob/master/img/imgwiki081s14.png)
 
 - Click “Hint” again. 
+
+- Note: We exclude "Language"-fileds from the view. This is just to show that this is possible.
+
+![picture](https://github.com/chempkovsky/CS2REACTJS/blob/master/img/imgwiki081s15.png)
+
 - Click “Next”-button
 
 - On the sixth page select “ViewModel.cs.t4” 
