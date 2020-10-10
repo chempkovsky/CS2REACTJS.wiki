@@ -128,7 +128,8 @@ It is recommended to deselect the Principal property !!!
 
 - Click “Hint” again. 
 
-- Note: We exclude "Language"-fileds from the view. This is just to show that this is possible.
+- Note 1: We exclude "Language"-fileds from the view. This is just to show that this is possible.
+- Note 1: We exclude all foreign-key-fileds of the master view. Although these fields play the most important role, we will not lose the functionality of the Edit-forms!!!
 
 ![picture](https://github.com/chempkovsky/CS2REACTJS/blob/master/img/imgwiki081s15.png)
 
