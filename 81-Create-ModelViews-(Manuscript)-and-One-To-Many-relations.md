@@ -48,7 +48,7 @@
 
 - On the fifth page check “Is Selected” for all nodes. Leave “Property Name” and “Json Property Name” unchanged.
 
-![picture](https://github.com/chempkovsky/CS2REACTJS/blob/master/img/imgwiki081s03)
+![picture](https://github.com/chempkovsky/CS2REACTJS/blob/master/img/imgwiki081s03.png)
 
 - Expand "Foreign Keys" and select "Author: Manuscripts"-node
 
