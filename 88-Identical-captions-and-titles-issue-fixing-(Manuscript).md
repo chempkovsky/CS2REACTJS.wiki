@@ -94,3 +94,5 @@ The batch operations always ignore changes applied to ViewModel properties. So, 
 
  ![picture](https://github.com/chempkovsky/CS2REACTJS/blob/master/img/imgwiki088s13.png)
 
+### Note:
+- Talking about renaming captions prompts and titles. You can accomplish this task with "WebApiServices"-wizard as well.
