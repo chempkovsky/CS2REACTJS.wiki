@@ -48,7 +48,7 @@
     - Click “Next”-button
 
 - On the third page of the dialog the developer should select the View. Select:
-    - “LitDialectView“. 
+    - “LitManuscriptView“. 
 - In the left panel select “UI List Properties” node and check "Shown" for all
 - With "Up" and "Down" buttons change the order of the fields
 - Check "New Line" as it is shown on the slide. 
@@ -104,7 +104,7 @@
       - Click “Start”-button
     - Close both dialogs
 ```html
-    <LitDialectViewLformComponent/>
+    <LitManuscriptViewLformComponent/>
 ```
 - In ”app-glbl-settings.service.tsx” set the correct URL of getWebApiPrefix method
 - With the VS 2019 run WebApi app (that is a server side) and with VS Code run LipApp (that is client side)
