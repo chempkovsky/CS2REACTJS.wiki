@@ -73,7 +73,7 @@
     - Close both dialogs
 
 - Right Click
-    - src/services/lit-language-view
+    - src/services/lit-publisher-view
     - And select “Add/JavaScript Wizard” menu item to open the Wizard dialog.
     - Repeat all the steps until the “Batch Actions” dialog box appears.
     - Note:
@@ -86,7 +86,7 @@
         - Click “Start”-button
         - Close both dialogs
 - Right Click
-    - src/components/lit-language-view
+    - src/components/lit-publisher-view
     - And select “Add/JavaScript Wizard” menu item to open the Wizard dialog.
     - Repeat all the steps until the “Batch Actions” dialog box appears.
     - Note:
