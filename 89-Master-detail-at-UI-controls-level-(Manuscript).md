@@ -1,3 +1,8 @@
+- Note:
+  - It does not matter which UI controls to use for master (combo, search dialog or autocomplete) and which UI controls to use for detail (combo, search dialog or autocomplete). The result will be the same.
+
+### Here is how to test the functionality of a master-detail
+
 - At first 
   - navigate to "Country (O2m)" form 
   - Apply filter "Country Name" = "unit"
