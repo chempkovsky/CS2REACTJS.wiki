@@ -165,7 +165,7 @@ const  LitBookViewRdroutingComponent = lazy(() => import('./components/lit-book-
 
 ![picture](https://github.com/chempkovsky/CS2REACTJS/blob/master/img/imgwiki0A2s04.png)
 
-### Adding LitBookViewRroutingComponent and LitBookViewRroutingComponent to Navigation bar (Material UI)
+### Adding LitBookViewRroutingComponent and LitBookViewRroutingComponent to Navigation bar (Fluent UI)
 - Open "App.tsx"-file
 - Add following JSX-fragment
 ```html
@@ -235,7 +235,7 @@ const  LitBookViewRdroutingComponent = lazy(() => import('./components/lit-book-
 ![picture](https://github.com/chempkovsky/CS2REACTJS/blob/master/img/imgwiki0A2s06.png)
 
 ### Navigation aware components for Manuscript
-After accomplishing all the steps above for Manuscript let's take a look at the LitManuscriptViewRroutingComponent. It includes paths to Book Views.
+After accomplishing all the steps above for Manuscript let's take a look at the LitManuscriptViewRroutingComponent. It includes paths for Book Views as well.
 
 ````html
 export default class LitManuscriptViewRroutingComponent extends Component<ILitManuscriptViewRroutingPropsInterface> {
