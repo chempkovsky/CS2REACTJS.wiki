@@ -20,4 +20,4 @@ In the "A0" article we mentioned non navigation aware components: efom, edlg, sf
 
 **So the master-detail chains naturally defines navigation chains with a business rules mentioned above.**
 
-Another important requirement is that all navigation aware components must know nothing about each other. The URL must be used to send data from one node of navigation to another. It means that Add/Update/Delete forms must be implemented not only as a dialogs but must be implemented as navigation aware pages as well.
+Another important requirement is that all components that support navigation should not know anything about each other. The URL must be used to send data from one node of navigation to another. It means that Add/Update/Delete forms must be implemented not only as a dialogs but they must be implemented as navigation aware pages as well.
