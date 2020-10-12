@@ -1,0 +1,23 @@
+In the "A0" article we mentioned non navigation aware components: efom, edlg, sform, sdlg, lform, ldlg, O2m.
+
+**On the other hand there exists typical navigational task related to master-detail chains.**
+
+- Take a look at the slide of 05 article.
+  - Database have a master-detail chains **longer than two**:
+    - Country > Author > Manuscript > Book
+    - Country > Dialect > Manuscript > Book
+- The typical navigational task can be formulated as below
+  - Having tabular form for "Country" the end user must be able to select one row and navigate to "Author"-tabular form with only the authors who was born in the selected country
+    - Having tabular form for "Author" the end user must be able to navigate back to "country"-tabular form
+    - Having tabular form for "Author" the end user must be able to open "Add Author" form with "Country" controls which are read only and already populated with data of master "Country" row.
+    - Having tabular form for "Author" the end user must be able to open "Update Author" form with "Country" controls which are read only.
+    - Having tabular form for "Author" the end user must be able to select one row and navigate to "Manuscript"-tabular form with only the manuscripts which was written by the selected Author
+      - Having tabular form for "Manuscript" the end user must be able to navigate back to "Author"-tabular form
+      - Having tabular form for "Manuscript" the end user must be able to open "Add Manuscript" form with "Author" and "Country" controls which are read only and already populated with data of master "Country" row and master "Author" row.
+      - Having tabular form for "Manuscript" the end user must be able to open "Update Manuscript" form with "Author" and "Country" controls which are read only.
+      - Having tabular form for "Manuscript" the end user must be able to select one row and navigate to "Book"-tabular form with only the books which was published for the selected Manuscript
+        - Having tabular form for "book" ...
+
+**So the master-detail chains naturally defines navigation chains with a business rules mentioned above.**
+
+Another important requirement is that all navigation aware components must know nothing about each other. The URL must be used to send data from one node of navigation to another. It means that Add/Update/Delete forms must be implemented not only as a dialogs but must be implemented as navigation aware pages as well.
