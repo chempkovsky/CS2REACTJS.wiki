@@ -17,7 +17,7 @@ The folder structures are identical. This is because we created the same compone
 - sdlg is a wrapper for the sform-component
   - sdlg is a dialog
   - edlg has "Ok"/"Cancel"-buttons
-  - edlg is used by "SearchDialog" controls of eform component
+  - edlg is used by "SearchDialog" controls of eform component (last two slides of 66 article)
 - lform is a component that wraps eform and edlg
   - lform is a tabular form with CRUD capability
 - ldlg is a wrapper for the lform-component
