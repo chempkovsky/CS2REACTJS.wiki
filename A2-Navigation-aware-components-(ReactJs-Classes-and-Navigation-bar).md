@@ -234,3 +234,68 @@ const  LitBookViewRdroutingComponent = lazy(() => import('./components/lit-book-
 
 ![picture](https://github.com/chempkovsky/CS2REACTJS/blob/master/img/imgwiki0A2s06.png)
 
+### Navigation aware components for Manuscript
+After accomplishing all the steps above for Manuscript let's take a look at the LitManuscriptViewRroutingComponent. It includes paths to Book Views.
+
+````html
+export default class LitManuscriptViewRroutingComponent extends Component<ILitManuscriptViewRroutingPropsInterface> {
+    static contextType = AppGlblSettingsContext;
+    render () {
+        let url = '/';
+        if(this.props.match) {
+            if(this.props.match.url) {
+                url = this.props.match.url;
+            }
+        }
+        if(url === '') url = '/';
+        if(!url.endsWith('/')) url = url.concat('/');
+        return(
+            <Route>
+              <Suspense fallback={<div>Loading...</div>}>
+                 <Switch>
+                   <Route path={`${url}LitManuscriptView/:depth/LitBookView/:p2x0/Manuscript/:p3x0/:mode`} render={(props) => <LitBookViewReditComponent {...props}  
+                                                        contMenuItems={this.props.contMenuItems} onContMenuItem={this.props.onContMenuItem}
+                                                        caption='Modify(Delete) LitBookView' />} /> 
+                   <Route path={`${url}LitManuscriptView/:depth/LitBookView/:p2x0/Manuscript/:mode`} render={(props) => <LitBookViewReditComponent {...props}  
+                                                        contMenuItems={this.props.contMenuItems} onContMenuItem={this.props.onContMenuItem}
+                                                        caption='Add LitBookView' />} /> 
+                    <Route path={`${url}LitManuscriptView/:depth/LitBookView/:p2x0/Manuscript`} render={(props) => <LitBookViewRlistComponent {...props}  
+                                                        maxHeight={this.props.maxHeight} filterMaxHeight={this.props.filterMaxHeight} 
+                                                        caption='List of LitBookView' 
+                                                        contMenuItems={this.props.contMenuItems} onContMenuItem={this.props.onContMenuItem}
+                                                        showBackBtn={this.props.showBackBtn} showAddFltItem={this.props.showAddFltItem} showFilter={this.props.showFilter}
+                                                        canAdd={this.props.canAdd} canUpdate={this.props.canUpdate} canDelete={this.props.canDelete} />} />
+                   <Route path={`${url}LitManuscriptView/:p2x0/:mode`} render={(props) => <LitManuscriptViewReditComponent {...props}  
+                                                        contMenuItems={this.props.contMenuItems} onContMenuItem={this.props.onContMenuItem}
+                                                        caption='Modify(Delete) LitManuscriptView' />} /> 
+                   <Route path={`${url}LitManuscriptView/:mode`} render={(props) => <LitManuscriptViewReditComponent {...props}  
+                                                        contMenuItems={this.props.contMenuItems} onContMenuItem={this.props.onContMenuItem}
+                                                        caption='Add LitManuscriptView' />} /> 
+                    <Route path={`${url}LitManuscriptView`} render={(props) => <LitManuscriptViewRlistComponent {...props}  
+                                                        maxHeight={this.props.maxHeight} filterMaxHeight={this.props.filterMaxHeight} 
+                                                        caption='List of LitManuscriptView' 
+                                                        contMenuItems={this.props.contMenuItems} onContMenuItem={this.props.onContMenuItem}
+                                                        showBackBtn={this.props.showBackBtn} showAddFltItem={this.props.showAddFltItem} showFilter={this.props.showFilter}
+                                                        canAdd={this.props.canAdd} canUpdate={this.props.canUpdate} canDelete={this.props.canDelete} />} />
+                    <Route exact path={`${url}`}>
+                        <Redirect to={`${url}LitManuscriptView`} /> 
+                    </Route>
+                </Switch>  
+              </Suspense>
+            </Route>
+        );
+    }
+}
+````
+- with Visual Studio 2019 run backend app Dm04WebApp.csproj
+- with Visual Studio Code Run frontend app 
+  - open Terminal ("Terminal/New Terminal"-menu item)
+  - in the terminal run the command
+  - npm start
+- The result is as below
+
+![picture](https://github.com/chempkovsky/CS2REACTJS/blob/master/img/imgwiki0A2s07.png)
+
+- The detail form is as below
+
+![picture](https://github.com/chempkovsky/CS2REACTJS/blob/master/img/imgwiki0A2s08.png)
