@@ -21,7 +21,7 @@ To add a custom ApplicationRoleManager implementation to your project, follow th
     }
 ````
 - open `App_Start\Startup.Auth.cs`-file 
-- find 'ConfigureAuth(IAppBuilder app){ ... }'-method. 
+- find `ConfigureAuth(IAppBuilder app){ ... }`-method. 
 - Place the cursor immediately after the line of code: `app.CreatePerOwinContext<ApplicationUserManager>(ApplicationUserManager.Create);`
 
 ````scharp
