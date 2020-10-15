@@ -107,3 +107,15 @@ On the last slides of 'B4' and 'B5' articles all tabular forms were empty. Of co
 - on the sixth page 
   - DO NOT click Save-button. Just copy generated code into the clipboard
 
+![picture](https://github.com/chempkovsky/CS2REACTJS/blob/master/img/imgwiki0B6s06.png)
+- open `src\shared\services\app-glbl-settings.service.tsx`-file
+- modify definition of the `dshBrds`-variable
+````javascript
+    dshBrds:  { [key: string]: number } = {
+        'ManuscriptRFeatureFtrComponent': 0,
+        'ManuscriptDFeatureFtrComponent': 1,
+    };
+````
+
+### Repeat all the steps for `aspnetchckdbcontext`-DBContext.
+Do not forget to define correct values for `currentId` and `startFromId` vars before generating the code.
