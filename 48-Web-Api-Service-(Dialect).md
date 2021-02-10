@@ -27,7 +27,7 @@
 
 ![picture](https://github.com/chempkovsky/CS2REACTJS/blob/master/img/imgwiki048s01.png)
 
-- On the third page of the dialog the developer should define Properties for filtering and sorting. For our view, “Is used by filter” and “Is used by sorting” must be checked for all fileds:
+- On the third page of the dialog the developer should define Properties for filtering and sorting. For our view, “Is used by filter” and “Is used by sorting” must be checked for all fields:
 
 ![picture](https://github.com/chempkovsky/CS2REACTJS/blob/master/img/imgwiki048s02.png)
 
