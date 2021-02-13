@@ -16,7 +16,7 @@ Let's continue with Book
     - LitBook
     - Click **“Add”**
 - Step #2:
-  - Open LitDialect file and modify the body of the class as it is shown on the slide
+  - Open LitBook file and modify the body of the class as it is shown on the slide
 
 ````csharp
 public class LitBook
