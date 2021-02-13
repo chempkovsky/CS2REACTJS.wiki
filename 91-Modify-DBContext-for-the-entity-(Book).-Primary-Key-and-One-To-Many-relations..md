@@ -106,7 +106,7 @@ It will add Fluent Api definition of the foreign key.
 
 ![picture](https://github.com/chempkovsky/CS2REACTJS/blob/master/img/imgwiki091s04.png)
 
-to define second one-to-many (optional-to-many) relation click "Next"-button
+to define third one-to-many (optional-to-many) relation click "Next"-button
 
 - Step #8:
   - On the "Foreign Key"-page select "Edition" and click "Next"-button
