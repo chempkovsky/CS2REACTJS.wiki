@@ -1,4 +1,5 @@
 Security has two aspects: Authentication and Authorization
+
 ### Authentication
 **Authentication implemented using OAuth 2.0 Bearer Token Usage.**
 Executing 00000-ContextLevelBatch.json (or 00000-ContextLevelBatch.fluentui.json) generates a basic ready to use implementation of such authentication.
