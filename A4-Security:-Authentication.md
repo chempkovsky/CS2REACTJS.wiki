@@ -19,7 +19,7 @@ Please consult 12,13,14 and 15 articles to clarify how to use "ContextLevelBatch
 ### Important "persistence" note:
 As it was mentioned above `src\shared\services\app-glbl-settings.service.tsx`-service holds **Bearer Token** in a local variable **which is not persistent**!!!
 
-````javasccript
+````javasccript 
     protected authInfo: any = null;
     public getAuthInfo(): any {
         return this.authInfo;
