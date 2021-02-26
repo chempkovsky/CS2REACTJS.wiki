@@ -1,7 +1,7 @@
 with "File explorer" open the folder of Visual Studio 2019 **solution**
 
 ![picture](https://github.com/chempkovsky/CS2REACTJS/blob/master/img/imgwiki0B0s01.png)
-- There there special files there:
+- There three special files there:
   - `Dm02Context.Dm02Context.csproj.Dm02Context.Literature.LitDbContext.json`-file was created by the wizards for "LitDbContext"-DbContext
   - `Dm02Context.Dm02Context.csproj.Dm02Context.AspNetBmSecurity.aspnetchckdbcontext.json`-file was created by the wizards for "aspnetchckdbcontext"-DbContext
   - `Dm02Context.Dm02Context.csproj.Dm02Context.Literature.LitDbContext.Feature.json`-file was created by the Feature wizard for "LitDbContext"-DbContext
