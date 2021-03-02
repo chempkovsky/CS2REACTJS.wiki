@@ -1,4 +1,4 @@
-On the last slides of 'B4' and 'B5' articles all tabular forms were empty. Of course, it's possible to enter data with lform components of dashboardView and modelView. But it's time consuming and it's easy to mistype if the list of modelViews is long enough. On the other hand, this task can be easily automated. We need the data in two forms: one form will be used to modify AppGlblSettingsService.vwModels and another form is a SQL insert commands.
+On the last slides of 'B4' and 'B5' articles all tabular forms were empty. Of course, it's possible to enter data with lform components of dashboardView and modelView. But it's time consuming and it's easy to mistype if the list of modelViews is long enough. On the other hand, this task can be easily automated. We need the data in two forms: one form will be used to modify AppGlblSettingsService.vwModels and another form is for SQL insert commands.
 
 ### Instructions:
 - Right click `src`-folder
